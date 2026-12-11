@@ -2,11 +2,11 @@
 
 Read `AGENTS.md` first.
 
-This is a Meta Quest / Horizon OS sample. Prefer Meta Quest Agentic Tools and the `hzdb` MCP server.
+This is a Meta VR / Horizon OS sample. Prefer Meta VR Agentic Tools and the `metavr` MCP server.
 
 Recommended setup:
 
 ```sh
 gemini extensions install https://github.com/meta-quest/agentic-tools
-npx -y @meta-quest/hzdb mcp install gemini-cli
+npx -y metavr@latest mcp install gemini-cli
 ```

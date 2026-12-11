@@ -1,9 +1,9 @@
-# Set up Meta Quest Agentic Tools
+# Meta VR AI tooling
 
 Run:
 
 ```sh
-npx -y @meta-quest/hzdb mcp install open-code
+npx -y metavr@latest mcp install open-code
 ```
 
-Then inspect `AGENTS.md` and use the `hzdb` MCP server for Quest/Horizon OS tasks.
+Then inspect `AGENTS.md` and use the `metavr` MCP server for Meta VR / Horizon OS tasks.

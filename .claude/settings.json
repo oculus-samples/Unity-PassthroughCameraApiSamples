@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "extraKnownMarketplaces": {
-    "meta-quest": {
+    "meta-vr": {
       "source": {
         "source": "github",
         "repo": "meta-quest/agentic-tools"
@@ -10,6 +10,6 @@
     }
   },
   "enabledPlugins": {
-    "meta-vr@meta-quest": true
+    "meta-vr@meta-vr": true
   }
 }

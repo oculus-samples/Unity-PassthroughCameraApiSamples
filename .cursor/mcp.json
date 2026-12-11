@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "hzdb": {
+    "metavr": {
       "command": "npx",
-      "args": ["-y", "@meta-quest/hzdb", "mcp", "server"]
+      "args": ["-y", "metavr@latest", "mcp", "server"]
     }
   }
 }
